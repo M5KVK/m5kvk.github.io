@@ -9,14 +9,15 @@ Back in [this post]({% post_url 2024-10-26-using-smartlink-to-access-my-remote-s
 an [IONOS](https://ionos.co.uk) Virtual Private Server to act as the exit node from my remote shack. 
 The exit node was needed because the remote shack could not be accessed directly over the Internet because: 
 - *initially* the remote shack's router was not connected directly to the internet, but was instead connected to somebody else's LAN - which meant there was double NAT'ing taking place; and 
-- *now* the host LAN now uses [StarLink](https://starlink.com) as its Internet Service Provider.
+- *now* the host LAN uses [StarLink](https://starlink.com) as its Internet Service Provider.
 
 The idea of providing HTTP access has gone away now that I have management access via [Zerotier](https://zerotier.com),
 so I have reduced the Exit Node down to being just an access point for [SmartLink](https://helpdesk.flexradio.com/hc/en-us/search/click?data=BAh7DjoHaWRsKwib30WOShk6D2FjY291bnRfaWRpA51wAToJdHlwZUkiDGFydGljbGUGOgZFVDoIdXJsSSJcaHR0cHM6Ly9oZWxwZGVzay5mbGV4cmFkaW8uY29tL2hjL2VuLXVzL2FydGljbGVzLzI3ODA4MDA1MjE4MjAzLUhvdy10by1TZXQtVXAtU21hcnRMaW5rBjsIVDoOc2VhcmNoX2lkSSIpNmE5OTJjNWEtZmNjYi00N2IwLWI3OGMtMDEwZDc2N2YyMGJiBjsIRjoJcmFua2kGOgtsb2NhbGVJIgplbi11cwY7CFQ6CnF1ZXJ5SSIOc21hcnRsaW5rBjsIVDoScmVzdWx0c19jb3VudGka--f2bea4df759c0bc0a3016fb2772c6fd6ce4ba6ca) traffic.
 I've also dispensed with access via [44net Cloud](https://44net.cloud) as the latency is horrible.
 
 Sticking with my desire to be able to rebuild the VPS *at the the drop of a hat* if it ever gets hacked or corrupted,
-I expanded the [Debops](https://debops.org) configuration. It's now really just the [ferm](http://ferm.foo-projects.org/) configuration:
+I expanded the [Debops](https://debops.org) configuration. It's now really just the [ferm](http://ferm.foo-projects.org/) configuration.
+I'll post about that separately.
 
 I also spent some time optimising the [Wireguard](https://wireguard.com) VPN to reduce latency and maximise throughout.
 
