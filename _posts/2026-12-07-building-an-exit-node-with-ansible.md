@@ -24,7 +24,7 @@ I can run:
 
 and end up with a fully configured server.
 
-`bootstrap` and ``site` are ansible *playbooks* that call other playbooks to:
+`bootstrap` and `site` are ansible *playbooks* that call other playbooks to:
 - secure the server;
 - ensure all the software is up to date;
 - enable automatic installation of security updates;
