@@ -20,6 +20,7 @@ lang: en
 timezone: Europe/London
 
 plugins:
+  - jekyll-feed # RSS feedS
   - jekyll-redirect-from
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
