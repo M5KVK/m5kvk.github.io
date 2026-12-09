@@ -47,11 +47,11 @@ I do a bit of mobile operation as well. I also do some construction. Some years 
 
 **I am also a member of:**
 
-- [Digital Modes Club](http://www.digital-modes-club.org/) (DMC) #1657
-- [European Phase Shift Keying Club](http://eu.srars.org/) (EPC) #4903
-- [Feld Hell Club](http://www.feldhellclub.org/) (FH) #1250
-- [Worked all Britain Awards](http://www.worked-all-britain.co.uk/) (WAB) #9012 (as M5KVK)
-- [30 Meter Digital Group](http://www.30meterdigital.org/) (30MDG) #1352
+- [Digital Modes Club](https://www.digital-modes-club.org/) (DMC) #1657
+- [European Phase Shift Keying Club](https://eu.srars.org/) (EPC) #4903
+- [Feld Hell Club](https://www.feldhellclub.org/) (FH) #1250
+- [Worked all Britain Awards](https://wab.intermip.net/default.php/) (WAB) #9012 (as M5KVK)
+- [30 Meter Digital Group](https://www.30meterdigital.org/) (30MDG) #1352
 
  ![eQSL certificate](/assets/img/M5KVK_AG.png)
 
